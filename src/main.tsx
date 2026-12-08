@@ -120,7 +120,7 @@ function Home({ open }: { open: OpenBooking }) {
 
     <section className="team-band" id="doctors" tabIndex={-1} aria-labelledby="doctors-title">
       <div className="section wrap">
-        <div className="section-head"><h2 id="doctors-title">Лица LINIYA</h2><p>Знакомьтесь со специалистами и выбирайте, к кому записаться. Профили демонстрационные, портреты иллюстративные.</p></div>
+        <div className="section-head"><h2 id="doctors-title">Наши врачи</h2><p>Знакомьтесь со специалистами и выбирайте, к кому записаться. Профили демонстрационные, портреты иллюстративные.</p></div>
         <div className="doctor-grid">{doctors.map(doctor => <DoctorCard key={doctor.id} doctor={doctor} open={open} />)}</div>
       </div>
     </section>
